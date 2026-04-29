@@ -1,0 +1,4 @@
+# Generated artifacts
+*.class
+input.txt
+model.txt
